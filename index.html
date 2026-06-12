@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdhul Fathir & Fathima Zulfa — Waleema</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%230b3d2e'/%3E%3Cpath d='M16 8c-2 4-6 6-6 10a6 6 0 1012 0c0-4-4-6-6-10z' fill='%23c9a227'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Josefin+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="pattern-bg" aria-hidden="true"></div>
+    <div class="floating-ornaments" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Envelope Intro -->
+    <div id="intro" class="intro-overlay">
+        <div class="envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-body">
+                <p class="envelope-label">You are cordially invited</p>
+                <p class="envelope-names">Fathir <span>&</span> Zulfa</p>
+            </div>
+        </div>
+        <button id="openInvite" class="open-btn" type="button">Open Invitation</button>
+    </div>
+
+    <main id="invitation" class="invitation hidden">
+        <header class="hero">
+            <div class="hero-frame">
+                <p class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+                <p class="opening-blessing">"In the name of Allah, The most Gracious, the most Merciful."</p>
+
+                <div class="ornament-line">
+                    <span class="diamond"></span>
+                </div>
+
+                <p class="occasion-tag">Waleema</p>
+                <h1 class="couple-names">
+                    <span class="name groom">Abdhul Fathir</span>
+                    <span class="ampersand">&</span>
+                    <span class="name bride">Fathima Zulfa</span>
+                </h1>
+                <p class="hero-sub">Together with their families, request the honour of your presence</p>
+
+                <div class="ornament-line">
+                    <span class="diamond"></span>
+                </div>
+            </div>
+        </header>
+
+        <section class="countdown-section reveal">
+            <h2 class="section-title">Counting Down</h2>
+            <div class="countdown" id="countdown">
+                <div class="countdown-item">
+                    <span class="countdown-num" id="days">00</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-num" id="hours">00</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-num" id="minutes">00</span>
+                    <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-num" id="seconds">00</span>
+                    <span class="countdown-label">Seconds</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="details-section reveal">
+            <div class="details-grid">
+                <article class="detail-card">
+                    <div class="card-icon">📅</div>
+                    <h3>Date</h3>
+                    <p class="detail-main">11th July 2026</p>
+                    <p class="detail-sub">Saturday</p>
+                </article>
+                <article class="detail-card">
+                    <div class="card-icon">🕐</div>
+                    <h3>Time</h3>
+                    <p class="detail-main">From 01:00 PM</p>
+                    <p class="detail-sub">Lunch reception</p>
+                </article>
+                <article class="detail-card wide">
+                    <div class="card-icon">📍</div>
+                    <h3>Venue</h3>
+                    <p class="detail-main">Grand Fayaz Reception Hall</p>
+                    <p class="detail-sub">No. 45, Gampola Road,<br>Hemmathagama</p>
+                    <button class="map-btn" type="button" id="mapBtn">View on Map</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="families-section reveal">
+            <h2 class="section-title">Our Families</h2>
+            <div class="families-grid">
+                <article class="family-card">
+                    <span class="family-role">Groom</span>
+                    <h3>Abdhul Fathir</h3>
+                    <p class="family-parents">Son of</p>
+                    <p class="family-names">Mr. M.B.M. Aroos<br>&amp; late A. Fareena Begum</p>
+                </article>
+                <div class="family-divider" aria-hidden="true">
+                    <span></span>
+                </div>
+                <article class="family-card">
+                    <span class="family-role">Bride</span>
+                    <h3>Fathima Zulfa</h3>
+                    <p class="family-parents">Daughter of</p>
+                    <p class="family-names">Mr. &amp; Mrs. M.B.M. Zulfikar</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="blessing-section reveal">
+            <blockquote class="closing-blessing">
+                "May Allah Bless Them, Shower His blessings upon them, and unite them in goodness."
+            </blockquote>
+            <div class="ornament-line small">
+                <span class="diamond"></span>
+            </div>
+        </section>
+
+        <section class="contact-section reveal">
+            <h2 class="section-title">Contact</h2>
+            <p class="contact-text">For enquiries, please reach out to</p>
+            <a href="tel:+94769670097" class="contact-link">
+                <span class="contact-name">Aroos</span>
+                <span class="contact-number">076 967 0097</span>
+            </a>
+        </section>
+
+        <footer class="footer">
+            <p>We look forward to celebrating with you</p>
+            <p class="footer-names">Abdhul Fathir &amp; Fathima Zulfa</p>
+            <p class="footer-date">11 · 07 · 2026</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
